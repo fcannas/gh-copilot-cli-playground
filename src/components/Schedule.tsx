@@ -1,12 +1,15 @@
 export default function Schedule() {
   const schedule = [
-    { time: "09:00", title: "Registration & Coffee", duration: "1h" },
-    { time: "10:00", title: "Opening Keynote", duration: "30m" },
-    { time: "10:30", title: "Workshop Sessions", duration: "2h" },
-    { time: "12:30", title: "Lunch Break", duration: "1h" },
-    { time: "13:30", title: "Hands-on Building", duration: "2.5h" },
-    { time: "16:00", title: "Demo & Presentations", duration: "1h" },
-    { time: "17:00", title: "Closing Remarks", duration: "30m" },
+    { time: "09:00", title: "Registrazione e Welcome Coffee", duration: "30m" },
+    { time: "09:30", title: "Opening Keynote - Microsoft Build", duration: "45m" },
+    { time: "10:15", title: "Azure & Cloud Technologies", duration: "1h 15m" },
+    { time: "11:30", title: "Coffee Break", duration: "15m" },
+    { time: "11:45", title: "AI & Copilot Technologies", duration: "1h 15m" },
+    { time: "13:00", title: "Networking Lunch", duration: "1h" },
+    { time: "14:00", title: "Dev Track Sessions (parallele)", duration: "1.5h" },
+    { time: "15:30", title: "Coffee Break", duration: "15m" },
+    { time: "15:45", title: "Hands-on Lab (opzionale - posti limitati)", duration: "1h 15m" },
+    { time: "17:00", title: "Closing & Networking", duration: "30m" },
   ];
 
   return (
